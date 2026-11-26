@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="MD Masoom Raja — Software Developer | AI & Backend Engineering" />
+<img src="profile-banner.svg" width="100%" alt="MD Masoom Raja — Software Developer | AI & Backend Engineering" />
 
 <br/>
 
