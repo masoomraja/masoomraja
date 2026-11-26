@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">MD Masoom Raja — JARVIS Inspired Developer Interface</title>
+  <desc id="desc">A futuristic cyan holographic interface with a rotating reactor, scanning beam, floating particles, and the name MD Masoom Raja.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#020817"/><stop offset="52%" stop-color="#061b35"/><stop offset="100%" stop-color="#020817"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00eaff"/><stop offset="50%" stop-color="#a5f3fc"/><stop offset="100%" stop-color="#168bff"/></linearGradient>
+    <radialGradient id="reactorGlow"><stop offset="0%" stop-color="#00dfff" stop-opacity=".18"/><stop offset="65%" stop-color="#008cff" stop-opacity=".07"/><stop offset="100%" stop-color="#008cff" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#087da5" stroke-opacity=".14" stroke-width=".8"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/><rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+  <ellipse cx="600" cy="175" rx="330" ry="190" fill="url(#reactorGlow)"/>
+  <g fill="none" stroke="#00dfff" stroke-width="2" opacity=".78" filter="url(#glow)"><path d="M32 82V30H164 M1036 30H1168V82"/><path d="M32 278V330H164 M1036 330H1168V278"/></g>
+  <g fill="none" stroke="#168bff" stroke-width="1" opacity=".45"><path d="M48 96H112L132 116H196 M1004 116H1068L1088 96H1152"/><path d="M48 264H112L132 244H196 M1004 244H1068L1088 264H1152"/></g>
+  <circle cx="600" cy="166" r="145" fill="#00cfff" opacity=".045" filter="url(#softGlow)"/>
+  <g transform="translate(600 164)" fill="none" stroke="#00dfff">
+    <circle r="139" stroke-opacity=".14" stroke-width="1"/>
+    <circle r="124" stroke-opacity=".52" stroke-width="1" stroke-dasharray="2 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/></circle>
+    <circle r="111" stroke-opacity=".76" stroke-width="1.5" stroke-dasharray="58 13 7 13"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/></circle>
+    <circle r="94" stroke-opacity=".38" stroke-width="1" stroke-dasharray="2 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
+    <circle r="78" stroke-opacity=".72" stroke-width="1.5" stroke-dasharray="90 18 8 18"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/></circle>
+    <circle r="58" stroke-opacity=".26" stroke-width="1"/><circle r="35" stroke="#7df9ff" stroke-opacity=".75" stroke-width="1.5"/>
+    <circle r="12" fill="#00dfff" fill-opacity=".15" stroke="#8cf7ff" stroke-width="2" filter="url(#glow)"><animate attributeName="r" values="10;15;10" dur="2.4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values=".08;.28;.08" dur="2.4s" repeatCount="indefinite"/></circle>
+    <g stroke-width="2" stroke-linecap="round" opacity=".75"><path d="M0 -145V-132 M0 132V145 M-145 0H-132 M132 0H145"/><path d="M-102 -102L-92 -92 M102 102L92 92 M102 -102L92 -92 M-102 102L-92 92"/></g>
+  </g>
+  <g font-family="Consolas,monospace" font-size="11" letter-spacing="1.1">
+    <text x="72" y="112" fill="#55dfff">SYSTEM STATUS</text><text x="72" y="134" fill="#8affd2">● ONLINE</text>
+    <text x="72" y="190" fill="#55dfff">CORE ENGINE</text><text x="72" y="212" fill="#a5f3fc">INITIALIZED</text>
+    <text x="72" y="268" fill="#55dfff">AI MODULE</text><text x="72" y="290" fill="#8affd2">● ACTIVE</text>
+    <text x="1128" y="112" text-anchor="end" fill="#55dfff">NEURAL NETWORK</text><text x="1128" y="134" text-anchor="end" fill="#8affd2">CONNECTED ●</text>
+    <text x="1128" y="190" text-anchor="end" fill="#55dfff">SYSTEM MODE</text><text x="1128" y="212" text-anchor="end" fill="#a5f3fc">DEVELOPER</text>
+    <text x="1128" y="268" text-anchor="end" fill="#55dfff">SECURITY</text><text x="1128" y="290" text-anchor="end" fill="#8affd2">● ENABLED</text>
+  </g>
+  <g fill="#00dfff" opacity=".55"><rect x="72" y="151" width="8" height="3"/><rect x="84" y="151" width="19" height="3"/><rect x="107" y="151" width="11" height="3"/><rect x="72" y="230" width="26" height="3"/><rect x="102" y="230" width="8" height="3"/><rect x="112" y="230" width="16" height="3"/><rect x="1072" y="151" width="11" height="3"/><rect x="1087" y="151" width="19" height="3"/><rect x="1110" y="151" width="18" height="3"/><rect x="1072" y="230" width="26" height="3"/><rect x="1102" y="230" width="8" height="3"/><rect x="1112" y="230" width="16" height="3"/></g>
+  <g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+    <text x="600" y="143" fill="#e8fcff" font-size="49" font-weight="750" letter-spacing="3" filter="url(#glow)">MD MASOOM RAJA</text>
+    <text x="600" y="183" fill="url(#cyan)" font-family="Consolas,monospace" font-size="17" font-weight="600" letter-spacing="4">SOFTWARE DEVELOPER // AI &amp; BACKEND</text>
+    <text x="600" y="216" fill="#9edfee" font-family="Consolas,monospace" font-size="13" letter-spacing="2.5">JAVA  |  PYTHON  |  SPRING BOOT  |  GENERATIVE AI</text>
+  </g>
+  <rect x="70" y="78" width="1060" height="1.5" fill="#00eaff" opacity=".72" filter="url(#glow)"><animate attributeName="y" values="78;292;78" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".08;.85;.08" dur="7s" repeatCount="indefinite"/></rect>
+  <g fill="#7df9ff">
+    <circle cx="244" cy="76" r="2.2"><animate attributeName="cy" values="76;58;76" dur="3.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;1;.2" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="312" cy="285" r="2"><animate attributeName="cy" values="285;263;285" dur="4.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.2;1" dur="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="882" cy="70" r="2.2"><animate attributeName="cy" values="70;92;70" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="954" cy="286" r="2"><animate attributeName="cy" values="286;264;286" dur="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.2;1" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="54" r="1.5"><animate attributeName="opacity" values=".1;1;.1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="302" r="1.5"><animate attributeName="opacity" values="1;.1;1" dur="3.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="600" y="345" text-anchor="middle" fill="#318eac" font-family="Consolas,monospace" font-size="10" letter-spacing="4">PERSONAL AI INTERFACE  //  SYSTEM READY</text>
+</svg>
